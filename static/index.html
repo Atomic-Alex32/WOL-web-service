@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wake on LAN</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main>
+<header><h1><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v9M7 6a8 8 0 1 0 10 0"/></svg>Wake on LAN</h1>
+<div><button id="scan">Scan Network</button><button id="add" class="primary">+ Add Device</button></div></header>
+<p role="status" id="notice"></p>
+<section><h2>Saved devices <span id="count"></span></h2>
+<div id="saved"></div></section>
+<section id="results" hidden><h2>Discovered devices</h2><div id="found"></div></section>
+<p class="hint">Status reflects the latest scan. Scan again after waking a device to check whether it responded.</p>
+</main>
+<dialog><form><h2 id="title">Add device</h2>
+<label>Device name<input id="friendly" required maxlength="80" placeholder="Office PC"></label>
+<label>MAC address<input id="mac" required maxlength="32" placeholder="00:11:22:33:44:55" autocapitalize="characters"></label>
+<label>IPv4 address (optional)<input id="addr" maxlength="15" placeholder="192.168.1.20"></label>
+<p role="alert"></p><footer><button type="button" id="cancel">Cancel</button><button class="primary">Save device</button></footer>
+</form></dialog></body></html>
